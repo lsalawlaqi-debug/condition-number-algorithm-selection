@@ -1,5 +1,9 @@
 # The Condition Number as a Feature for Optimizer Selection
 
+COM 701 project — Lama Alawlaqi (448540001)
+
+Repository: https://github.com/lsalawlaqi-debug/condition-number-algorithm-selection
+
 This code tests whether the condition number κ(H) helps a machine-learning model choose the cheapest method (Gradient Descent, BFGS, or Newton's method) for strongly convex quadratic problems.
 
 ## Files
